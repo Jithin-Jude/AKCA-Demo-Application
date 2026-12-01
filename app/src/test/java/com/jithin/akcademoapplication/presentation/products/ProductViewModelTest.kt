@@ -1,9 +1,11 @@
 package com.jithin.akcademoapplication.presentation.products
 
-import com.jithin.akcademoapplication.domain.model.Product
-import com.jithin.akcademoapplication.domain.model.Rating
-import com.jithin.akcademoapplication.domain.usecase.FilterProductsUseCase
-import com.jithin.akcademoapplication.domain.usecase.GetProductsUseCase
+import com.jithin.akcademoapplication.feature.products.domain.model.Product
+import com.jithin.akcademoapplication.feature.products.domain.model.Rating
+import com.jithin.akcademoapplication.feature.products.domain.usecase.FilterProductsUseCase
+import com.jithin.akcademoapplication.feature.products.domain.usecase.GetProductsUseCase
+import com.jithin.akcademoapplication.feature.products.presentation.ProductUiState
+import com.jithin.akcademoapplication.feature.products.presentation.ProductViewModel
 import io.mockk.coEvery
 import io.mockk.mockk
 import kotlinx.coroutines.Dispatchers

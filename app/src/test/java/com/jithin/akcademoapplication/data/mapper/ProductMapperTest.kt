@@ -1,7 +1,8 @@
 package com.jithin.akcademoapplication.data.mapper
 
-import com.jithin.akcademoapplication.data.remote.dto.ProductDto
-import com.jithin.akcademoapplication.data.remote.dto.RatingDto
+import com.jithin.akcademoapplication.feature.products.data.mapper.ProductMapper
+import com.jithin.akcademoapplication.feature.products.data.remote.dto.ProductDto
+import com.jithin.akcademoapplication.feature.products.data.remote.dto.RatingDto
 import org.junit.Assert.assertEquals
 import org.junit.Test
 

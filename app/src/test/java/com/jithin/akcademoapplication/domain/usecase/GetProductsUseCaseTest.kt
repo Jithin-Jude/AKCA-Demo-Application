@@ -1,8 +1,9 @@
 package com.jithin.akcademoapplication.domain.usecase
 
-import com.jithin.akcademoapplication.domain.model.Product
-import com.jithin.akcademoapplication.domain.model.Rating
-import com.jithin.akcademoapplication.domain.repository.ProductRepository
+import com.jithin.akcademoapplication.feature.products.domain.model.Product
+import com.jithin.akcademoapplication.feature.products.domain.model.Rating
+import com.jithin.akcademoapplication.feature.products.domain.repository.ProductRepository
+import com.jithin.akcademoapplication.feature.products.domain.usecase.GetProductsUseCase
 import io.mockk.coEvery
 import io.mockk.coVerify
 import io.mockk.mockk

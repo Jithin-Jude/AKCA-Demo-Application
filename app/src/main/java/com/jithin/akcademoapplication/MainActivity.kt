@@ -9,9 +9,9 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
 import androidx.compose.ui.Modifier
-import com.jithin.akcademoapplication.presentation.products.ProductScreen
-import com.jithin.akcademoapplication.presentation.products.ProductViewModel
-import com.jithin.akcademoapplication.ui.theme.AKCADemoApplicationTheme
+import com.jithin.akcademoapplication.feature.products.presentation.ProductScreen
+import com.jithin.akcademoapplication.feature.products.presentation.ProductViewModel
+import com.jithin.akcademoapplication.core.ui.theme.AKCADemoApplicationTheme
 import dagger.hilt.android.AndroidEntryPoint
 
 @AndroidEntryPoint

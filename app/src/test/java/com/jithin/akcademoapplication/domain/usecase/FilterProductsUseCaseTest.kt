@@ -1,7 +1,8 @@
 package com.jithin.akcademoapplication.domain.usecase
 
-import com.jithin.akcademoapplication.domain.model.Product
-import com.jithin.akcademoapplication.domain.model.Rating
+import com.jithin.akcademoapplication.feature.products.domain.model.Product
+import com.jithin.akcademoapplication.feature.products.domain.model.Rating
+import com.jithin.akcademoapplication.feature.products.domain.usecase.FilterProductsUseCase
 import org.junit.Assert.assertEquals
 import org.junit.Test
 
